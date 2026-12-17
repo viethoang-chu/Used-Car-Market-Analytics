@@ -1,0 +1,13 @@
+# Raw & processed datasets (too large for GitHub)
+data/*.csv
+*.csv
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
